@@ -1,0 +1,2168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAP by Checkmarx Scanning Report</title>
+<link
+	href="DVWA_ZAP_Report/normalize/normalize.css" rel="stylesheet">
+<link
+	href="DVWA_ZAP_Report/themes/original/main.css" rel="stylesheet">
+<link
+	href="DVWA_ZAP_Report/themes/original/colors.css" rel="stylesheet">
+</head>
+<body>
+	<header>
+		<h1>ZAP by Checkmarx Scanning Report</h1>
+		<p>
+			<span>Generated with</span> <a href="https://zaproxy.org"><img
+				src="DVWA_ZAP_Report/zap32x32.png" alt="The ZAP logo" class="zap-logo">ZAP</a>
+			<span>on Sat 28 Nov 2026, at 12:11:12</span>
+		</p>
+		<p>ZAP Version: 2.17.0</p>
+		<p>
+			ZAP by <a href="https://checkmarx.com/">Checkmarx</a>
+		</p>
+	</header>
+
+	<main>
+
+		<section id="contents" class="contents">
+			<h2>Contents</h2>
+			<nav>
+				<ol>
+					<li><a
+						href="#about-this-report">About This Report</a>
+						<ol>
+							
+							<li><a
+								href="#report-parameters">Report Parameters</a></li>
+						</ol></li>
+					<data-th-block>
+					<li><a
+						href="#summaries">Summaries</a>
+						<ol>
+							<li><a
+								href="#risk-confidence-counts">Alert Counts by Risk and Confidence</a></li>
+							<li><a
+								href="#site-risk-counts">Alert Counts by Site and Risk</a></li>
+							<li><a
+								href="#alert-type-counts">Alert Counts by Alert Type</a></li>
+							<li><a
+								href="#insights">Insights</a></li>
+						</ol></li>
+					<li><a
+						href="#alerts">Alerts</a>
+						<ol>
+							
+							 
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-2-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Medium</span>, <span>Confidence</span>=<span
+									class="confidence-level">High</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-2-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Medium</span>, <span>Confidence</span>=<span
+									class="confidence-level">Medium</span> <span>(1)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-1-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Low</span>, <span>Confidence</span>=<span
+									class="confidence-level">High</span> <span>(2)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-1-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Low</span>, <span>Confidence</span>=<span
+									class="confidence-level">Medium</span> <span>(2)</span></a></li>
+							
+							
+							  
+							
+							
+							
+							
+							<li><a
+								href="#alerts--risk-0-confidence-3"><span>Risk</span>=<span
+									class="risk-level">Informational</span>, <span>Confidence</span>=<span
+									class="confidence-level">High</span> <span>(1)</span></a></li>
+							
+							<li><a
+								href="#alerts--risk-0-confidence-2"><span>Risk</span>=<span
+									class="risk-level">Informational</span>, <span>Confidence</span>=<span
+									class="confidence-level">Medium</span> <span>(1)</span></a></li>
+							
+							
+							  
+						</ol></li>
+					<li><a
+						href="#appendix">Appendix</a>
+						<ol>
+							<li><a
+								href="#alert-types">Alert Types</a></li>
+						</ol></li>
+					</data-th-block>
+				</ol>
+			</nav>
+		</section>
+
+		<section
+			id="about-this-report" class="about-this-report">
+			<h2>About This Report</h2>
+
+			
+
+			<section
+				id="report-parameters">
+				<h3>Report Parameters</h3>
+				<div class="report-parameters--container">
+					<h4>Contexts</h4>
+					
+					
+					<p>No contexts were selected, so all contexts were included by default.</p>
+					  
+
+					<h4>Sites</h4>
+					
+					<p>The following sites were included:</p>
+					<ul class="sites-list">
+						<li><span class="site">http://127.0.0.1</span></li>
+					</ul>
+					
+					<p>(If no sites were selected, all sites were included by default.)</p>
+					<p>An included site must also be within one of the included contexts for its data to be included in the report.</p>
+
+					<h4>Risk levels</h4>
+					<p>
+						<span>Included</span>:
+						 
+						<span class="included-risk-codes"><span class="risk-level">High</span>, <span class="risk-level">Medium</span>, <span class="risk-level">Low</span>, <span class="risk-level">Informational</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						 <span>None</span>
+						
+					</p>
+
+					<h4>Confidence levels</h4>
+					<p>
+						<span>Included</span>:
+						
+						
+						<span class="included-confidence-codes"><span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span></span>
+					</p>
+					<p>
+						<span>Excluded</span>:
+						
+						
+						<span class="included-confidence-codes"> <span class="confidence-level">User Confirmed</span>, <span class="confidence-level">High</span>, <span class="confidence-level">Medium</span>, <span class="confidence-level">Low</span>, <span class="confidence-level">False Positive</span></span>
+					</p>
+				</div>
+			</section>
+		</section>
+
+		
+		<section>
+			
+		</section>
+		
+		<section id="summaries" class="summaries">
+			<h2>Summaries</h2>
+
+			<section
+				id="risk-confidence-counts">
+				<h3>Alert Counts by Risk and Confidence</h3>
+				<table class="risk-confidence-counts-table">
+					<caption>
+						<p>This table shows the number of alerts for each level of risk and confidence included in the report.</p>
+						<p>(The percentages in brackets represent the count as a percentage of the total number of alerts included in the report, rounded to one decimal place.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%"><col
+							style="width: 14.0%">
+						<col style="width: 14.0%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup"
+								colspan="5">Confidence</th>
+						</tr>
+						<tr>
+							<th scope="col">User Confirmed</th>
+							<th scope="col">High</th>
+							<th scope="col">Medium</th>
+							<th scope="col">Low</th>
+							<th scope="col">Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="5">Risk</th>
+							<th scope="row">High</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>0</span><br> <span class="additional-info-percentages">(0.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Medium</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(12.5%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(12.5%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>2</span><br> <span class="additional-info-percentages">(25.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Low</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(25.0%)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(25.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>4</span><br> <span class="additional-info-percentages">(50.0%)</span></td>
+						</tr>
+						<tr>
+							
+							<th scope="row">Informational</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(12.5%)</span></td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(12.5%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>2</span><br> <span class="additional-info-percentages">(25.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row">Total</th>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(50.0%)</span></td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(50.0%)</span></td>
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0.0%)</span></td>
+							<td><span>8</span><br> <span
+								class="additional-info-percentages">(100%)</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="site-risk-counts">
+				<h3>Alert Counts by Site and Risk</h3>
+				<table class="site-risk-counts-table">
+					<caption>
+						<p>This table shows, for each site for which one or more alerts were raised, the number of alerts raised at each risk level.</p>
+						<p>Alerts with a confidence level of &quot;False Positive&quot; have been excluded from these counts.</p>
+						<p>(The numbers in brackets are the number of alerts raised for the site at or above that risk level.)</p>
+					</caption>
+					<colgroup>
+						<col>
+						<col>
+					</colgroup>
+					<colgroup>
+						<col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%"><col
+							style="width: 16.25%">
+					</colgroup>
+					<thead>
+						<tr>
+							<td colspan="2" rowspan="2"></td>
+							<th scope="colgroup" colspan="4">Risk</th>
+						</tr>
+						<tr>
+							<th scope="col">
+								<span>High</span><br>  <span
+									class="additional-info-percentages">(= High)</span>  
+							</th>
+							<th scope="col">
+								<span>Medium</span><br>   <span
+									class="additional-info-percentages">(&gt;= Medium)</span> 
+							</th>
+							<th scope="col">
+								<span>Low</span><br>   <span
+									class="additional-info-percentages">(&gt;= Low)</span> 
+							</th>
+							<th scope="col">
+								<span>Informational</span><br>   <span
+									class="additional-info-percentages">(&gt;= Informational)</span> 
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="rowgroup"
+								rowspan="1">Site</th>
+							<th scope="row">http://127.0.0.1</th>
+							
+							<td><span>0</span><br> <span
+								class="additional-info-percentages">(0)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(2)</span></td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(6)</span></td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(8)</span></td>
+							
+						</tr>
+					</tbody>
+				</table>
+			</section>
+
+			<section
+				id="alert-type-counts">
+				<h3>Alert Counts by Alert Type</h3>
+				<table class="alert-type-counts-table">
+					<caption>
+						<p>This table shows the number of alerts of each alert type, together with the alert type&#39;s risk level.</p>
+						<p>(The percentages in brackets represent each count as a percentage, rounded to one decimal place, of the total number of alerts included in this report.)</p>
+					</caption>
+					<thead>
+						<tr>
+							<th scope="col">Alert type</th>
+							<th scope="col">Risk</th>
+							<th scope="col">Count</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-0">Content Security Policy (CSP) Header Not Set</a></th>
+							<td class="risk-level">Medium</td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(50.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-1">Missing Anti-clickjacking Header</a></th>
+							<td class="risk-level">Medium</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(25.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-2">Cookie without SameSite Attribute</a></th>
+							<td class="risk-level">Low</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(12.5%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-3">In Page Banner Information Leak</a></th>
+							<td class="risk-level">Low</td>
+							<td><span>2</span><br> <span
+								class="additional-info-percentages">(25.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-4">Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</a></th>
+							<td class="risk-level">Low</td>
+							<td><span>5</span><br> <span
+								class="additional-info-percentages">(62.5%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-5">X-Content-Type-Options Header Missing</a></th>
+							<td class="risk-level">Low</td>
+							<td><span>4</span><br> <span
+								class="additional-info-percentages">(50.0%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-6">Authentication Request Identified</a></th>
+							<td class="risk-level">Informational</td>
+							<td><span>1</span><br> <span
+								class="additional-info-percentages">(12.5%)</span></td>
+						</tr>
+						<tr>
+							<th scope="row"><a
+								href="#alert-type-7">Session Management Response Identified</a></th>
+							<td class="risk-level">Informational</td>
+							<td><span>3</span><br> <span
+								class="additional-info-percentages">(37.5%)</span></td>
+						</tr>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th scope="row">Total</th>
+							<td></td>
+							<td>8</td>
+						</tr>
+					</tfoot>
+				</table>
+			</section>
+			
+			<section
+				id="insights">
+				<h3 class="left-header">Insights</h3>
+				<table class="insights-table">
+						<caption>
+						<p>This table shows information that is likely to be very relevant to you, but which is not related to vulnerabilities, or potentially even related to the application in question.</p>
+					</caption>
+					<thead>
+					<tr>
+						<th scope="col">Level</th>
+						<th scope="col">Reason</th>
+						<th scope="col">Site</th>
+						<th scope="col">Description</th>
+						<th scope="col">Statistic</th>
+					</tr>
+					</thead>
+					<tbody>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 2xx</div>
+						</td>
+						<td align="center">
+							<div>56 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 3xx</div>
+						</td>
+						<td align="center">
+							<div>42 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of responses with status code 4xx</div>
+						</td>
+						<td align="center">
+							<div>1 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type image/png</div>
+						</td>
+						<td align="center">
+							<div>14 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/css</div>
+						</td>
+						<td align="center">
+							<div>14 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with content type text/html</div>
+						</td>
+						<td align="center">
+							<div>71 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method GET</div>
+						</td>
+						<td align="center">
+							<div>85 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Percentage of endpoints with method POST</div>
+						</td>
+						<td align="center">
+							<div>14 %</div>
+						</td>
+						</tr>
+					
+						<tr>
+						<td class="risk-0">
+							<div>Info</div>
+						</td>
+						<td>
+							<div>Informational</div>
+						</td>
+						<td>
+							<div>http://127.0.0.1</div>
+						</td>
+						<td>
+							<div>Count of total endpoints</div>
+						</td>
+						<td align="center">
+							<div>7   </div>
+						</td>
+						</tr>
+					
+					</tbody>
+				</table>
+			</section>
+		</section>
+
+		<section id="alerts" class="alerts">
+			<h2>Alerts</h2>
+			<ol>
+				
+				 
+				 
+				
+				
+				<li id="alerts--risk-2-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medium</span>, <span>Confidence</span>=<span
+							class="confidence-level">High</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-0">Content Security Policy (CSP) Header Not Set</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1/robots.txt</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.github.io/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (302 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1/robots.txt HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+Cookie: security=impossible; PHPSESSID=d75eb42a397c1acd02da32d69513a253
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (161 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 404 Not Found
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (311 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01//EN&quot; &quot;http://www.w3.org/TR/html4/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;404 Not Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Not Found&lt;/h1&gt;
+&lt;p&gt;The requested URL was not found on this server.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.71 (Debian) Server at 127.0.0.1 Port 80&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-2-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Medium</span>, <span>Confidence</span>=<span
+							class="confidence-level">Medium</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-1">Missing Anti-clickjacking Header</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1/DVWA/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1021.html">CWE-1021</a></span> 
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/11-Client-side_Testing/09-Testing_for_Clickjacking/">WSTG-v42-CLNT-09</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.github.io/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The response does not protect against &#39;ClickJacking&#39; attacks. It should include either Content-Security-Policy with &#39;frame-ancestors&#39; directive or X-Frame-Options.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (224 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1/DVWA/ HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (272 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Expires: Tue, 23 Jun 2009 12:00:00 GMT
+Cache-Control: no-cache, must-revalidate
+Pragma: no-cache
+Vary: Accept-Encoding
+Content-Length: 1342
+Content-Type: text/html;charset=utf-8
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (1342 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE html&gt;
+
+&lt;html lang=&quot;en-GB&quot;&gt;
+
+	&lt;head&gt;
+
+		&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot; /&gt;
+
+		&lt;title&gt;Login :: Damn Vulnerable Web Application (DVWA)&lt;/title&gt;
+
+		&lt;link rel=&quot;stylesheet&quot; type=&quot;text/css&quot; href=&quot;dvwa/css/login.css&quot; /&gt;
+
+	&lt;/head&gt;
+
+	&lt;body&gt;
+
+	&lt;div id=&quot;wrapper&quot;&gt;
+
+	&lt;div id=&quot;header&quot;&gt;
+
+	&lt;br /&gt;
+
+	&lt;p&gt;&lt;img src=&quot;dvwa/images/login_logo.png&quot; /&gt;&lt;/p&gt;
+
+	&lt;br /&gt;
+
+	&lt;/div&gt; &lt;!--&lt;div id=&quot;header&quot;&gt;--&gt;
+
+	&lt;div id=&quot;content&quot;&gt;
+
+	&lt;form action=&quot;login.php&quot; method=&quot;post&quot;&gt;
+
+	&lt;fieldset&gt;
+
+			&lt;label for=&quot;user&quot;&gt;Username&lt;/label&gt; &lt;input type=&quot;text&quot; class=&quot;loginInput&quot; size=&quot;20&quot; name=&quot;username&quot;&gt;&lt;br /&gt;
+
+
+			&lt;label for=&quot;pass&quot;&gt;Password&lt;/label&gt; &lt;input type=&quot;password&quot; class=&quot;loginInput&quot; AUTOCOMPLETE=&quot;off&quot; size=&quot;20&quot; name=&quot;password&quot;&gt;&lt;br /&gt;
+
+			&lt;br /&gt;
+
+			&lt;p class=&quot;submit&quot;&gt;&lt;input type=&quot;submit&quot; value=&quot;Login&quot; name=&quot;Login&quot;&gt;&lt;/p&gt;
+
+	&lt;/fieldset&gt;
+
+	&lt;input type=&#39;hidden&#39; name=&#39;user_token&#39; value=&#39;d297a6dbd4a060a573afd92d54e3e09a&#39; /&gt;
+
+	&lt;/form&gt;
+
+	&lt;br /&gt;
+
+	
+
+	&lt;br /&gt;
+	&lt;br /&gt;
+	&lt;br /&gt;
+	&lt;br /&gt;
+	&lt;br /&gt;
+	&lt;br /&gt;
+	&lt;br /&gt;
+	&lt;br /&gt;
+
+	&lt;/div &gt; &lt;!--&lt;div id=&quot;content&quot;&gt;--&gt;
+
+	&lt;div id=&quot;footer&quot;&gt;
+
+	&lt;p&gt;&lt;a href=&quot;https://github.com/digininja/DVWA/&quot; target=&quot;_blank&quot;&gt;Damn Vulnerable Web Application (DVWA)&lt;/a&gt;&lt;/p&gt;
+
+	&lt;/div&gt; &lt;!--&lt;div id=&quot;footer&quot;&gt; --&gt;
+
+	&lt;/div&gt; &lt;!--&lt;div id=&quot;wrapper&quot;&gt; --&gt;
+
+	&lt;/body&gt;
+
+&lt;/html&gt;</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-frame-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Modern Web browsers support the Content-Security-Policy and X-Frame-Options HTTP headers. Ensure one of them is set on all web pages returned by your site/app.</p>
+
+<p>If you expect the page to be framed only by pages on your server (e.g. it&#39;s part of a FRAMESET) then you&#39;ll want to use SAMEORIGIN, otherwise if you never expect the page to be framed, you should use DENY. Alternatively consider implementing Content Security Policy&#39;s &quot;frame-ancestors&quot; directive.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				<li id="alerts--risk-1-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Low</span>, <span>Confidence</span>=<span
+							class="confidence-level">High</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-3">In Page Banner Information Leak</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1/robots.txt</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.github.io/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server/">WSTG-v42-INFO-02</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/497.html">CWE-497</a></span> 
+				</li>
+				<li>
+					<span><a href="https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The server returned a version banner string in the response content. Such information leaks may allow attackers to further target specific issues impacting the product and version in use.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>There is a chance that the highlight in the finding is on a value in the headers, versus the actual matched string in the response body.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (302 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1/robots.txt HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+Cookie: security=impossible; PHPSESSID=d75eb42a397c1acd02da32d69513a253
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (161 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 404 Not Found
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (311 bytes)</summary>
+				
+				<pre><code>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.01//EN&quot; &quot;http://www.w3.org/TR/html4/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;
+&lt;title&gt;404 Not Found&lt;/title&gt;
+&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;Not Found&lt;/h1&gt;
+&lt;p&gt;The requested URL was not found on this server.&lt;/p&gt;
+&lt;hr&gt;
+&lt;address&gt;Apache/2.4.71 (Debian) Server at 127.0.0.1 Port 80&lt;/address&gt;
+&lt;/body&gt;&lt;/html&gt;
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Apache/2.4.71</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Configure the server to prevent such information leaks. For example:</p>
+
+<p>Under Tomcat this is done via the &quot;server&quot; directive and implementation of custom error pages.</p>
+
+<p>Under Apache this is done via the &quot;ServerSignature&quot; and &quot;ServerTokens&quot; directives.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-4">Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1/DVWA/dvwa/css/login.css</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.github.io/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server/">WSTG-v42-INFO-02</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/497.html">CWE-497</a></span> 
+				</li>
+				<li>
+					<span><a href="https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The web/application server is leaking version information via the &quot;Server&quot; HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (357 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1/DVWA/dvwa/css/login.css HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://127.0.0.1/DVWA/login.php
+Cookie: security=impossible; PHPSESSID=d75eb42a397c1acd02da32d69513a253
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (251 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Last-Modified: Sat, 28 Nov 2026 06:17:45 GMT
+ETag: &quot;34a-661502293d71e&quot;
+Accept-Ranges: bytes
+Content-Length: 842
+Vary: Accept-Encoding
+Content-Type: text/css
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (842 bytes)</summary>
+				
+				<pre><code>body {
+	background: #fefffe;
+	font: 12px/15px Arial, Helvetica, sans-serif;
+	line-height: 20px;
+	color: #6b6b6b;
+}
+
+#wrapper {
+	text-align: center;
+	margin: 0 auto;
+}
+
+#content {
+	display: inline-block;
+	padding: 20px;
+	width: auto;
+}
+
+#footer {
+	position: absolute;
+	width: 100%;
+	height: 50px;
+	bottom: 0px;
+	left: 0px;
+}
+
+label {
+	float: left;
+	text-align: right;
+	margin-right: 0.5em;
+	display: block;
+	overflow: hidden;
+	padding-right: 50px;
+	font-weight: bold;
+}
+
+.loginInput {
+	float: left;
+	color: #6B6B6B;
+	width: 320px;
+	background-color: #F4F4F4;
+	border: 1px;
+	border-style: solid;
+	border-color: #c4c4c4;
+	padding: 6px;
+	margin-bottom: 12px;
+}
+
+fieldset {
+	width: 350px;
+	padding: 10px 20px 10px 20px;
+	overflow: hidden;
+	border-style: none;
+}
+
+p {
+	font-size: 10px;
+}
+
+</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Apache/2.4.71 (Debian)</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that your web server, application server, load balancer, etc. is configured to suppress the &quot;Server&quot; header or provide generic details.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-1-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Low</span>, <span>Confidence</span>=<span
+							class="confidence-level">Medium</span> <span>(2)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1</span> <span>(2)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-2">Cookie without SameSite Attribute</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1/DVWA/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://top10.owasp.org/2021/A01_2021-Broken_Access_Control/">OWASP_2021_A01</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					<span><a href="https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/06-Session_Management_Testing/02-Testing_for_Cookies_Attributes/">WSTG-v42-SESS-02</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/1275.html">CWE-1275</a></span> 
+				</li>
+				<li>
+					<span><a href="https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/">OWASP_2025_A01</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.github.io/www-project-top-ten/2017/A5_2017-Broken_Access_Control.html">OWASP_2017_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_DEV_STD = </span>
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>A cookie has been set without the SameSite attribute, which means that the cookie can be sent as a result of a &#39;cross-site&#39; request. The SameSite attribute is an effective counter measure to cross-site request forgery, cross-site script inclusion, and timing attacks.</p>
+ </td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (224 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1/DVWA/ HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (622 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 302 Found
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Set-Cookie: security=impossible; path=/; HttpOnly
+Set-Cookie: PHPSESSID=9fda5d3e02743df3f4f1c14833aeafa5; expires=Sun, 29 Nov 2026 06:38:09 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=d75eb42a397c1acd02da32d69513a253; expires=Sun, 29 Nov 2026 06:38:09 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+Location: login.php
+Content-Length: 0
+Content-Type: text/html; charset=UTF-8
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>security</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>Set-Cookie: security</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that the SameSite attribute is set to either &#39;lax&#39; or ideally &#39;strict&#39; for all cookies.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-5">X-Content-Type-Options Header Missing</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1/DVWA/dvwa/images/login_logo.png</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				<li>
+					<span><a href="https://top10.owasp.org/2021/A05_2021-Security_Misconfiguration/">OWASP_2021_A05</a></span> 
+				</li>
+				<li>
+					 <span>POLICY_QA_STD = </span>
+				</li>
+				<li>
+					 <span>POLICY_PENTEST = </span>
+				</li>
+				<li>
+					<span><a href="https://www.zaproxy.org/docs/desktop/addons/common-library/alerttags/#systemic">SYSTEMIC</a></span> 
+				</li>
+				<li>
+					<span><a href="https://cwe.mitre.org/data/definitions/693.html">CWE-693</a></span> 
+				</li>
+				<li>
+					<span><a href="https://owasp.github.io/www-project-top-ten/2017/A6_2017-Security_Misconfiguration.html">OWASP_2017_A06</a></span> 
+				</li>
+				<li>
+					<span><a href="https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/">OWASP_2025_A02</a></span> 
+				</li>
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to &#39;nosniff&#39;. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p>
+
+<p>At &quot;High&quot; threshold this scan rule will not alert on client or server error responses.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (365 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1/DVWA/dvwa/images/login_logo.png HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+referer: http://127.0.0.1/DVWA/login.php
+Cookie: security=impossible; PHPSESSID=d75eb42a397c1acd02da32d69513a253
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (231 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 200 OK
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Last-Modified: Sat, 28 Nov 2026 06:17:45 GMT
+ETag: &quot;2380-661502293d7a7&quot;
+Accept-Ranges: bytes
+Content-Length: 9088
+Content-Type: image/png
+
+</code></pre>
+				
+				
+			</details> <details class="response-body">
+				<summary>Response body (9088 bytes)</summary>
+				
+				<pre><code>PNG
+
+   IHDR   È   r   	  #GIDATxìÜpdÛá;Û¶mÛ¶mÛ¶mÛ¶çz&lt;wlÛdÖûëÖ°_wÒ}ºã½«¾ªUýî¦ZÁ½*U¯ç(fÅ88þÕ1ü¿ñ×WâìÂ$´DDf­¯_(JHJu8&#39;@r
+=0$¢(Î\¨²È&lt;¨¦è±Xm¸	 pXDQ¢ `;Bld&gt;&quot;J ²õß:p;¼îÐ?;	êa+|!VxZ*ÿ¨º¢&quot;-¡&gt;z`&quot;Vâ.ã&gt;Áb×¸£Xé¨ð²2èS+¬
+DÅeÐ+q ÁÄç±:cÉqxhE$á#Ò£:b6a+c&amp;&amp;b*facÖ`#¶â®â}Gó/¡5âXÚãÄBË`¯	û8C³±H&quot;¨îÃx	$_p-ÅP&quot;a&gt;é¸yW(6¿I*­¸±±ÏØúð63dØ	±@uáÄFSlÂ[}Àd2#;tÇgnÃC¢òÄX\Q
+ÓpËÆ`+ÔPrã6ÄCU ´(4pÂ³KLÅ^~Í@¬ &quot;Ý |@&quot;Hø¢? g0_ù ®Blà#?¸`$ cT á+Aø(Ý¯Ø£ö@là*ð8xÄwa¯	»b¢/Îã&gt;º#B(¸¹Ï£6º?{8b9ÄET a
+c&gt;ãzÀ=&gt;:®+mAÎ$G &amp;,PÐ!x!Êû`&quot;|!V¸Ôþìéº1â©
+$tËxÁLD´0öN%þXá5*$&#39;&gt;Bº¦¸¡)C¾òÅ\Äã[hæÙà¾¤¦H:A(:¤¸£#îC~²)ÂÑúÎðèôùâýCöPt1²ûªÓm,¥ð¢Ós¤2I|üdmÈânxùÉgg8ßëÊÊ7ÝH$³ ?9²þxÅ=ñbà RCSþ${»ÖxªõòÕ¿jØ!zã)ÄÀ}ÔöT$©ñ¢Si#Ì|uW:øUóg§é
+D¦$/ÞCt¸w@Ò@¾z«|Ra/Ä¨Í,*ê9ìà³pÐóÆX|qñ¡YDE²¢Ã[øÒgj¸A«îCø°f1Hd&lt;èÐÆ 8ÜTÃéqbÂ9dfI%g\fÃY5ØÀåð°nÐlBE²¢C.@&amp;à7?HDì9PåPuPÉìA&#39;M&#39;wD°@ü¯&quot;#)£ÆNÊT¿IëcuµÚãúÃîë¼}lü7;&quot;öVÌÇ#´ ôõ?7S)Ú×~ôÀìÄE|õ [1ñzVh:ü@]Ï_¼0ã-ªBö56=+64jÀÒåh?9½«´`d?ÄB&#39;ñÀRM~Z¾¾¾òèñcù÷ÜÙð°,^¶R¦ý¸k®¤YÂÏ¶mÛ¶õ?­¢ìf³V°¶mÛ¶mÛ¶£Í¾M¿þ&amp;uó÷é3Ó]sÜ©sêaçN§{¦¿êò !º÷ :÷­;æ­ÚÜüv¢MûBQÐµèÝ°&gt;j¼9{8xø¨xüäP¨Jò:ÉM$¿±À¹¸iÉ²UböÜV^µf Êãa¾Ë&gt;uú,ëoÍ[¸D¼|ùÒyNó,fÝsêôJHÍVó¨¾¯ÖÀovìÜÃsÛLÿÝ°¶îøÁ¢¥+¬ãÍ¿Xãç´1&gt;&lt;~â~e¼E¢´´·® 
+ ¨;y§¦PìÞ»_$g4Ii¹&quot;)=WÄ§dF1a5IHãäÈñvÅÒ«Ct_roÉï0,0A2ÀÇú{ñ)Ù¡ññ0âÆÝX+3·QÓ¤,Ö=½ú .=}é£.êlü&amp;=&#39;3¦ü]AÔÞ°¶¥O&lt;ñÉöyÆ&amp;dªª*7T#]2¢¯=Õ4ElÝ¾·âÅ¼5 $Ð ò&amp;V¯ÝÕ7K0Ø(§ÏD%ÿÖcq°{ª ¬F1Iö!öì; H5{½Ï9&#39; mû;£ÅôsE:õ`­?§³÷qâ ú-öÞçÏC8±ÆÄ|qá&gt;ÃÚ®9zÄ:^ÛE¨6ÆÊÊJÙÜ÷{ïÑg úk@ é@
+to
+zgL]zôl¤zðP»öÜ¹{½a-~âóA^9}æ,KÊb.¯\Nbîó¥ºÕ *q_3@%ù5n1Ï;AÂZ¯4þå\®aØ£ÕQ,X´TÎÑ2\Ô&quot;¢èöàá#Çäiéû]&#39;Ëu+§R ùq @IM³yËvA´\ò´àB[åÈ¯ì&gt;âqÃÄ)3Y#UJQ¢îpb&lt;uZ$0¤3ÔÖ{÷îã¾Íó
+ò¿UkÖãÙ°æÒ86IlÙ¶c&gt;üF1ãL´WëX %Ö&quot;é6Æ/ðÃFë=&#39;JrþÂ%uÜ25¸å 3ÊJÓgÕ¨,5à÷\jã&amp;³ÆýôàÁCe²Øí¹-Ú²þD?NÅÏY?VÚdÁ}÷&lt;æñc\ì7p¯ç7zÜ$Aôu1óp!#7àÊÊøù$mx!¥ÝÕ2¬÷Û :A}¿_$þËt#ÇhbC rÃÒÉÙ£0UlÜ¼-$QßÆ|ËÈMnWãà&#39;GÒuiýzü¤i¥ÎæiÆÛ&lt;ð}Øe¸×F¿k7D¹9ñÅ&quot;¡¢6kÙ^%kcì»wÿNû°ßo³ü±| ÙbH É¥+¨­²Àq0 ¹vH÷ÞýÑ_*Ý³»öè¦iÖ±&quot;Å/]F;ýVí
+hàÐ¬¹uëÕOýÎe.£uP¹&#39;z¸yàâ¥+¬g7~ÒT7)ÿM«×n:ö»Åßö¬c¯
+ ñ	}µ$ijVs)uÚ¢n½ÎjÖ
+
+Hn¶ýö¸d ?U¤,¢ô¢¸{oÖð´õ·&gt;&lt;ÒÑûÂóÈô(@]{öCôÛñ®AÅB¬(±f&lt;#¢f.sÙ}íúÖI¦«Fee{{K°µbã¦­¢q\UÍ%õï¶6Fþ±SQw³=i	ÄÄ§Ü½å°µ Èg|dm­ ¯Á[qëÖm±wÿA1dÄèæ,Såü¶ÑZàÛñ¢7oÝÁ¤Õõ7qÿaÆÃë¦dØÝqIb×}ØR&amp;×ü;Ô¿rÍÉBÑÚ&lt;ÖQ
+îp¿ê)&lt;ppkcÂ&amp;6Ó8ÖÉH1¤yÚSpª¥dÕ+xñì&#39;û Aô·õ2 VW Iü&#39;RgZÒ¦Fx÷	.&gt;xøHJç¡xì&#39;¥ÙÖm;Céß£E®~úôKUh,¥Ù2;^9aûoH0%¦æ°$uEEØ¾s·úï!µÂÞ[·ïàçÛ´y|U2²üÁQ¡,*-ðÌoÝÉ:p¢&lt;-î²R²Î}ÊS*Éê@!á0,5Ëç¯ú×@Þâ1¡×ÑVI±°sZVq)i¦êijÞ²=ëþ]M«ª_WasN¹öº¸Ú2QÚt,beP0ó¡6hg3·Q73äÿéË=§ø	$âï8îïÉÓmq¢ ¿å»÷&quot;&lt;@|6vhSß Q}ûs	$R×Íà©2*Àm¤7P&amp;±5gë8ÇKj i¼çÜhS¶³olxÇðl` CÕrL9µ¶³æ	¢éÙËÛÔ0*cÂ$JSÆ\sÿÁ&lt;û9¹_Ý§e 8æäµåØ|°I-Èx&lt;£@Ü½&gt; 	¨G5|¸NBcCÆ:JýÆ9¨1&#39;ê&quot;Ò.æ5	§G½tD&amp;îá£Ç\¯ÃkHst6ýQËZlf)@$ÖdDC1oï?xXÄ%fZ×U¯_{&gt;&lt;}j=
+3»·Èy ä|: 	Õ8\þÍM£HËÎDý0ý7+¨A1cv¤þÇ®#¦ÁI6j7aªÛu8%J`ärÖ Qe.w÷8o&#39; Li09|#Æ# 9g¯_&#39;e&gt;°e*a¼sPM,Z&amp;@ËW®¢­vlIbæ®Cª&lt;×w~åê5Ür÷ÓI&quot;úÎºú&lt;Q&amp;îwóð0eôÏ)í ôì®¿9züÄ8\OÃuFN%Ã\¨CL1Û°¢á(ÄJªFéá8]{Ù]×}ê&#39;5øê~ÖF&lt;èÚµë&quot;ÑrÚDÃÝ»-w¯/Ö  ò)õÑ	éÖ¿UlÉòUèd&lt;ÚË°e ­+i¾Ë\ Æ`y¯àéºpñ×o Xÿãõê7Ø&gt;^F®@¼CÒNËßTûÂnF×wE°A¡@+Òá­Öë6lr2´w9&#39;Ûi°#Ë\ü ²ÝÝÛ+²î^Çû|¨WYA¼C®&amp;ÍÆ¦Çá¸aÀÛìR&gt;ºÄ§9Ü®?A]=J&lt;?mR{Kgê8\&amp;
+8¥GÑÕ0!$¬à¿y÷ìÐÏyDàñ|§ôF5 Èt÷ @¾å _ S¡^@ØkHhº¿iµç©uÿ¨Wù~ Ìiõe6ýÜ@òØSÁ£ÔrìcôO&gt;K}ýÀ­ß¸E¬ß°Ù&gt;äèt&lt;röÜ À
+¢ÞÊóùB@°¤È+Ix?U+W¯³
+¬óÜyÇÝ{! ùû&quot;©7Iþ ½ß¤ Ú%ØõwPMHô57!§*»yk7¯	NHÝ{ÝëD©ïÜ¹ëv}Ú»
+0HÆÄ4{¼§°K/UÚ_ïLEü
+åÏñÉÙÆ8Iæ± HÚ¤¿£ØË­d7Çy`­:XÓ¨ðíÝwÏÉæõ~´·¾!´f$OH
+êÑ#(ÜÔ¦Cëïd5oåfhï[¡
+iUCÒåþb¤y,G6b8.×ÿ¢UÆ:®©6ýx²ÚAò&quot;ãá¡ÂàôåÔ8âYf[ëq( ¨z¯Ýºt¬Ý¦*³aËIg8*róÛFÌÝK YÈ ÇÉ&quot;p@ðmÅ{4@¾Ëtõº@AñE]8«ÖäØñ.]åþõh&amp;Á±?P¡Ô«|Ü¥\öóÎÆ8ÍONÖ[60Ld&lt;`s=v]
+
+jÙÍ%öÇX)¨O&#39;JP=gýg	r÷®@S+Ó£äíA äÕÕ{3X&#39;#§F¯n©ñmÉV£X­ÿyÂJvîÞè¸5	±	¤i»¤¢${ÔßÛ·ÿ ò¬~¨#$½E^Kou¦=¥ÍØÜÈ(©]±j q
+  (Û`òlë¸Ò-q¦9ä5Ã;U¼HèNH³8*RCå¨Û©gp|©^5P rXòäÈâÄäG^ã´q®Aoçº¶n_ ¢ÉXÃFa©gpanÞº]¿v[ò= ²ãø(½dLªâxÊuËÕêÁ¢Z=_­ÇFÄ³ñ(£]&#39;©´ë«^·¿×3@2ÀqJòëFqcA ùyumGe&lt;ù&#39;mÑ~¶M@:¼E
+­´mZã+ÉÚµÎ.Y	ÒÞ@*	PMâ)O
+D¥Çvµ=ÍÌ¬(Õ%&gt;¡&lt;×ÃHÝOL7ë£g#¨Ba%è´»WÈj@bÓc;Í1&amp;ò ¡þS­ÚvfýõDßÁýz¤·k¾¬¼,êüqAC¤¬ãßl&gt;ðáAÜBëø~@à[ú0ì¡±!ÒSR#BMµ-/Ö¬ÛhLçH¨z\b§tøòLÏìf4ÇØ¸y«Ãfcud+NzV¯ª,à8#ùõ_)süQ A`]ß&lt;iÊL5óUï[*5è³¶j7øçIºÝi!ØÖS¶¢öÚµM}ß©
+¯-ënTÐR-ÐÀ0äº=}òÔhP+¨$xéòÕ8¥ë£,©j£&gt;® jcfN¾Üé5îÞ/×@z2NxåôX¯ÌñýA d/&quot;·ö½^&lt;ZÚ¬D³¾Û³Ñi3¹y\zÓKÉ_´uÇ¡ºHik-¹¥IN¶jû&lt;T3ÔJd* &gt;ÄèfUÆUçLt5!áVæÑ¢ÀñFò^qOXen÷ð.#Ài  iõÂÔ-ÛÐRý@¢$× f@?Öç%¶û¨ª·1vII)@à]ÈôjÊÿwÉ¾eê.	Ïu£ÇOD_Q
+Üî£#ÕìD!ÜR_î^x¥¸-FqZhÚ^@`q£¸Çoó&gt;ã}çÌ[ÓSó uÒú[¸`%Ö®¥2©`ùïÈ(ý³ç,â$§¿o¤ÏM»ÿ£xÉXW´ÖëÎ9NÌ1\íäî­¨kw//0ëÎñÞ¦jsëi 6ü6©Wì ¡w/øøÕk×­9G1	N 2r¡ú°SO1G¿öe&amp;@¾ûGX6N*t÷* K&#39;eýî¡µ~F²4Õ¬&quot;öì3 ç´àY$ô;$ÃÑBô:Çç-ÆùÉ$püÉe^ÿ$@^{*º¼ó7ÈÚmOe o4Ý»ÚooOAëL¸Vaº N6K¸¸*ïpÀ&amp;uå©OµêÑQÝÓûFnÐÊzcÜøt£!ÀhÏª_·£#%5¢QU0¢ÒÛrz¤8Þ&amp;ù¢Ë¼&gt;)`³ÆÈ(ìaw-§ïT,²ÿËêÀã(Vâ¢5ý&quot;Ý	ÁÐÕ¯Íç@²%´tF¹Úépâ¦8ÜÒ¦$ÅCF¢*Õÿ[·~r_ä`æ»{ÙÆù86K~-¤¿ËnáF ð«;?Ü¹k:&#39;22§	2èòzÉñ±ä&quot;Ùrl&lt;\-Z²\¿ç °·¬6íh?Ñ·ôB&amp;CäÝøÐ=¸(=HF`ÓÄ¡²SÎwø:µá4¨¤Àq_ò&#39;	ß÷øfä²úÈ¨ts8åÙÙó8øjb¶÷Pà¬´ß°}lvÈpgS¢m~í{&gt;òJm:BñZ¦uI¯îßÛ6l¯2¡%­×¿Ðq&#39;ø-*äÓÝ_KpÀ®xàØ$&#39;p¼Aò!ùÖ%@æÓÇ[Và  ÉB®Ô=(gMbÃçÍ~Ãz0Ô³}ç.iåyy]¨@D÷íwO%¿Þ&#39;@&gt;$k1Ø&lt;f0S¥ßNm­?qÒ_µaqw)c^ÇÓ·¬­´!¸Ì40&lt;&quot;­åÒ&#39;wïÚZdªáôè§x­óù[­fbø°¼!°ð¿¡»oß±Mà«×zvö.N~ñ÷AFM=¾boL½nÃfýÚ.04\Dä;^ïJÈ³Á¼&gt;:6¬U(ÓÕ3^óìþzól§£ã$Fð&quot;ú4ã½ð vÎ§ÚÐZÜ½o¿3c§ä78þ!¹Ê0Õ 0&gt;q$&#39;Q³jüwBZ%íÃ.E¨§n¹¢wsy¼0&quot;*K´½¯ ÁMª]&amp;@f&quot;C	²G%wYë9t2äH|]mÃûT©Ä Ò XÉ9ÕÐÕÞ1=P
+FþÑ+aãÍìO8¾$ù±aWñîì 	ÀAÅ&gt;MÂ ØQðTõ÷Q¿/Æ&quot;Ñ¥yôÐ0âXüJç.).D_sYëØhA÷ÐQfÂnµy´ &#39;ýA§Úxæ;y¿j@=ÀQ.ùçwJ&gt;iÇäà bÐýáb$ê8(82Óéa«WÈsB±Ëõ¾aäGNµààþ&gt;v*Õ¨ªdÏ½Îe­¸fýXjÖûÓ8p°C0DÅÙO~DðbXïÏ9©EqÉ*;Ôó¨ÙxÖqäË+\ÀñRò¿	¯¼ñþ8@ÔZôìüPë~ÐÄZºø® RNì¡ÕQu/¤ê&amp;@àÑ«À7i°ôÛ¨6¤ð.üoÅ)ÁfôÝ&quot;úógÉèÃJëè£&gt;ÞÉfnÿ 0l!w/ðÉÔÀÞdëoEÅOÂÂ7©=xÀpE­GyyyÈ0k£JË0y$$$b~?OtxèËõ8&lt; 0A²ßKÑAËlÅ3Èc«.[æh~M-Bq¼_-=À·?8îáK¯àç&#39;}¾~¾o×Fò«àx¯ä¡Ì[&lt;ÀÑ×F¹ÊðÎ¤6J)ùPÐCtHò7ê(ÅàoÜ/ºê/&gt;
+&lt;~³¡ Á&amp;×ÂmÆkHÝyÜ2vqO%V 1¨øUI­ Na#Ç²ß}|Ø3\T«÷K¾ç¸Î4ÊUþ^ÄÂ,@[¢ìeK_FÓ2èïTÈZFk&amp;Ü&quot;$5QD´é0hcÊµè­6Ï@&amp;4V¹SawAÔÀç;ï!ÓÓùö×¦ÍÛjÜ½r[ònÉÕÀtõ.à;i«|ïË
+Ô?Ã ÔK&quot;.þ7¢áØxºÿ±Øøt¨&#39;Õ÷È{Ú«ï`¨.^N¨t4Kò;ë©ÌrôðPÂ^ã3eÁùÂâmB:ÂûÂâè¬¸u&gt;ð¦íÚ½/ÔôµuDK´	@õæiE[Ù¡2&gt;Ù8½¨zÔÔ3&gt;»5Wü­^ý	ÐµG[:S§õo¸Øã]À1NÉ±z¥&amp;ç° ¢o4#CM7|ï(ÆÙ&quot;:KeI)&gt;ÛG=T&amp;ájx
+½¤c×G Àï}K®d1Ö	UÃò kqÜ}ãg&gt;0nëpªúÝ¿{¿2§Ãa¾?¾,&amp;®&lt;ÜX*hÒøÿíÝp$yÀáÿ¬½{¶mÛ¶mÛ¶ïr¾=Û¶mÛ¶me½y¿çóTWefÓeºª¨Øï_5L 2Î©£=7Ãèk:S7Ù8ó¹ûxwùÆL ¿ñ9¯ó8×²Ó4MÆåAÖ !7~õÛAüÑÿógÃ×,ä&#39;zvÖSo÷d.o¡ÍI5ÌÂå-t	â.o¡­H9LÀåÃê·~¿lGñÓßoßAÀº4UúVÝsT¸h]Iõ´tééE4:0À®Í¼Þ¡D­­dí9à(RÆüô#ª@ªÚåùDë= ­,¡` ãUÝÌ}NÔq&gt;ÖWÆ1O\IÊï	Áì£/QììQòe3ÏÊçg QÃf&#39;µª2µùà:ªôâmàWÉÄqQüìQò*Að=«¼;QÇcTHatåàÚltààC¦ÏÄqÃæ¤*ÜJTÙ?3ì:HqÌÎ;Á©THç2vf_{9ÜAÊ d/¢Êwt®xgî êØKÇn hboRGgÑ1ÇD?3)2¹Ý2ïÈDY4ÌÊ0ÆåN` 2*Ið+2;Ú&amp;&quot;õIYPÒß*2yfí¹¨aÛê*ãXo?XÑën`l²qKät=)¶´¬»¨dQa5I{R(ÃèÃ%¾eNRFä76!F.&#39;rúqHµìKµ#ìbæâ}¢Túßz{~&quot;ª¼Ï¤ñxìzp?ÓPV&quot;ÕW2AÖ_LÙL$Ý¸¨¡ýéÐÆãX×ç1%¯³;²³Wv$ÑÖø&amp;AÖSt!5ÊÂ&lt;OÔð&amp;´Á0¦àF¬ÛèFÊ;©yOÏ§DGZ¦d¢wÐ¡F$6äs¢{X¬Ì²GÑÈhdGY±7ó¢üLp!©åÊ@:ñÑ«¨jÒ}ø¨áYV§2ÎqC¾$ÈzéIdÍÄì5f»n§}HNÙ¿+ ë,R=ÿYÂZ&lt;JÔðG0ç0»Åx kGÓDV{:73ËÜDô]Hùôá/¢P?Y8&gt;ç¦Ãh2¯lÈD3&gt;a!´hv³ò&gt;QÐÛE*)¾ôÓ:n¦gÝ¥9o~å*Ö¥Ç(8£ÞìÃDÐ#gÐHtëÆQ2_u¼ÏÌ9_aANà9ÍÀ=lÏ#y6SÒ?~bÍ³éÄ¹EH;RH+²¨%JÔñòÈÜÜ/ÆÜÅ/YM¼ÃµÈÊL:æ± 72¨ã^&amp;Ì9¹y(¨õIPÒê,ìDb]ÄÄ¤&quot;2gÉY=8Çù ëã¶a&gt;ºRô2jS!êá¶Ëy¼i`0QÐ§ÌN¾Ê@:ò
+1úq2ãj(Ofbg=¶ao¤/rg³/ë2ãÕ9æ	ØûDÔÃ_Yà^c!Þ#âAÆ&amp;Hf¤h?8¤ÑÀTìÍÓ%Ñ Îfat£/C¾ck*¤2Éz&quot;ZègÎeiÚF!³r¯-ÔÄL[à,¸äz`dRF²2ý~äB§i58[øÈéQæ+Æ¬ÜCÅmLCHÉ¢üNôqû³.sÑT@WæeÎâI~&#39;âuV,ÆD\Ì¢ ·Xe £R$sòÑêà^äz8úr&gt;Wp#wñ0Ïð*1he°írÑ£i$
+z­iO*u#O1T?®`±g^ìÅ÷DC¸%H@ÈhñëÜ$Æ/³½1=gñQÀO40	Ê@FÇP¦çAb4õg3g(*¬À=4¼Ät&amp;ÁHÊº|IxMèR ù9÷òû0	ã)#éÎÞ¼Lb~áöeÚQtgM.á{&quot;§þÜÉÖGÚL e,Ór(ï#Á\ÃÌB¥Æ7þ&lt;lÉê,Æì,ÍöÌí¼Í@&quot;!¼ÅÅ¬MwÒ±ÌF/ÑH´²&amp;Þå6egux¡DM|ÈµìÅ¢-¢¤|m¨iXC¹»y÷ùAä¾çsÞãEnãLöcCaVüEÈqÙ8kx·øÏx{¸Ø-Y&gt;¤¶âæíÝÂ¢    IEND®B`</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>x-content-type-options</code></pre></td>
+	</tr>
+	
+	
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to &#39;nosniff&#39; for all web pages.</p>
+
+<p>If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+				 
+				
+				
+				<li id="alerts--risk-0-confidence-3">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informational</span>, <span>Confidence</span>=<span
+							class="confidence-level">High</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-6">Authentication Request Identified</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">POST http://127.0.0.1/DVWA/login.php</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The given request has been identified as an authentication request. The &#39;Other Info&#39; field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to &quot;Auto-Detect&quot; then this rule will change the authentication to match the request identified.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>userParam=Login</p>
+
+<p>userValue=Login</p>
+
+<p>passwordParam=password</p>
+
+<p>referer=http://127.0.0.1/DVWA/login.php</p>
+
+<p>csrfToken=user_token</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (418 bytes)</summary>
+				
+				<pre><code>POST http://127.0.0.1/DVWA/login.php HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+content-type: application/x-www-form-urlencoded
+referer: http://127.0.0.1/DVWA/login.php
+content-length: 81
+Cookie: security=impossible; PHPSESSID=d75eb42a397c1acd02da32d69513a253
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (81 bytes)</summary>
+				
+				<pre><code>username=ZAP&amp;password=ZAP&amp;Login=Login&amp;user_token=6140ce92d64baeca0e2457eba795a1dc</code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (426 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 302 Found
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=c70e151a74097c947e6949db9ab4414b; expires=Sun, 29 Nov 2026 06:38:09 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+Location: login.php
+Content-Length: 0
+Content-Type: text/html; charset=UTF-8
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>Login</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>password</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				<li id="alerts--risk-0-confidence-2">
+					<h3>
+						<span>Risk</span>=<span
+							class="risk-level">Informational</span>, <span>Confidence</span>=<span
+							class="confidence-level">Medium</span> <span>(1)</span>
+					</h3>
+					<ol>
+						
+						<li class="alerts--site-li">
+							<h4>
+								<span class="site">http://127.0.0.1</span> <span>(1)</span>
+							</h4>
+							<ol>
+								
+								<li>
+									<h5>
+										<a
+											href="#alert-type-7">Session Management Response Identified</a> <span>(1)</span>
+									</h5>
+									<ol>
+										<li><details>
+												<summary>
+													<span class="request-method-n-url">GET http://127.0.0.1/DVWA/</span>
+												</summary>
+												
+<table class="alerts-table">
+	<tr>
+		<th scope="row">Alert tags</th>
+		<td>
+			<ul class="alert-tags-list">
+				
+			</ul>
+		</td>
+	</tr>
+	<tr>
+		<th scope="row">Alert description</th>
+		<td> 
+<p>The given response has been identified as containing a session management token. The &#39;Other Info&#39; field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to &quot;Auto-Detect&quot; then this rule will change the session management to use the tokens identified.</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Other info</th>
+		<td> 
+<p>cookie:security</p>
+
+<p>cookie:PHPSESSID</p>
+ </td>
+	</tr>
+	<tr>
+		<th scope="row">Request</th>
+		<td><details open="open">
+				<summary>Request line and header section (224 bytes)</summary>
+				
+				<pre><code>GET http://127.0.0.1/DVWA/ HTTP/1.1
+host: 127.0.0.1
+user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+pragma: no-cache
+cache-control: no-cache
+
+</code></pre>
+				
+				
+			</details> <details class="request-body" open="open">
+				<summary>Request body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Response</th>
+		<td><details open="open">
+				<summary>Status line and header section (622 bytes)</summary>
+				
+				<pre><code>HTTP/1.1 302 Found
+Date: Sat, 28 Nov 2026 06:38:09 GMT
+Server: Apache/2.4.71 (Debian)
+Set-Cookie: security=impossible; path=/; HttpOnly
+Set-Cookie: PHPSESSID=9fda5d3e02743df3f4f1c14833aeafa5; expires=Sun, 29 Nov 2026 06:38:09 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=d75eb42a397c1acd02da32d69513a253; expires=Sun, 29 Nov 2026 06:38:09 GMT; Max-Age=86400; path=/; HttpOnly; SameSite=Strict
+Location: login.php
+Content-Length: 0
+Content-Type: text/html; charset=UTF-8
+
+</code></pre>
+				
+				
+			</details> <details class="response-body" open="open">
+				<summary>Response body (0 bytes)</summary>
+				
+				<pre><code></code></pre>
+				
+				
+			</details></td>
+	</tr>
+	<tr>
+		<th scope="row">Parameter</th>
+		<td><pre><code>security</code></pre></td>
+	</tr>
+	
+	<tr>
+		<th scope="row">Evidence</th>
+		<td><pre><code>security</code></pre></td>
+	</tr>
+	<tr>
+		<th scope="row">Solution</th>
+		<td> 
+<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>
+ </td>
+	</tr>
+</table>
+
+											</details></li>
+									</ol>
+								</li>
+								
+							</ol>
+						</li>
+						
+					</ol>
+				</li>
+				
+				
+				  
+			</ol>
+		</section>
+
+		<section id="appendix" class="appendix">
+			<h2>Appendix</h2>
+
+			<section id="alert-types" class="alert-types">
+				<h3>Alert Types</h3>
+				<p class="alert-types-intro">This section contains additional information on the types of alerts in the report.</p>
+				<ol>
+					<li
+						id="alert-type-0">
+						<h4>Content Security Policy (CSP) Header Not Set</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10038/">Content Security Policy (CSP) Header Not Set</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP">https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</a></li>
+										<li><a
+											href="https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html">https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</a></li>
+										<li><a
+											href="https://www.w3.org/TR/CSP/">https://www.w3.org/TR/CSP/</a></li>
+										<li><a
+											href="https://w3c.github.io/webappsec-csp/">https://w3c.github.io/webappsec-csp/</a></li>
+										<li><a
+											href="https://web.dev/articles/csp">https://web.dev/articles/csp</a></li>
+										<li><a
+											href="https://caniuse.com/#feat=contentsecuritypolicy">https://caniuse.com/#feat=contentsecuritypolicy</a></li>
+										<li><a
+											href="https://content-security-policy.com/">https://content-security-policy.com/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-1">
+						<h4>Missing Anti-clickjacking Header</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10020/">Anti-clickjacking Header</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1021.html">1021</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options">https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-2">
+						<h4>Cookie without SameSite Attribute</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10054/">Cookie without SameSite Attribute</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/1275.html">1275</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-cookie-same-site">https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-cookie-same-site</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-3">
+						<h4>In Page Banner Information Leak</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10009/">In Page Banner Information Leak</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/497.html">497</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/">https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-4">
+						<h4>Server Leaks Version Information via &quot;Server&quot; HTTP Response Header Field</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10036/">HTTP Server Response Header</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/497.html">497</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>13</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://httpd.apache.org/docs/current/mod/core.html#servertokens">https://httpd.apache.org/docs/current/mod/core.html#servertokens</a></li>
+										<li><a
+											href="https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)">https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</a></li>
+										<li><a
+											href="https://www.troyhunt.com/shhh-dont-let-your-response-headers/">https://www.troyhunt.com/shhh-dont-let-your-response-headers/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-5">
+						<h4>X-Content-Type-Options Header Missing</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10021/">X-Content-Type-Options Header Missing</a>)
+									</span>   
+								</td>
+							</tr>
+							<tr>
+								<th scope="row">CWE ID</th>
+								<td><a
+									href="https://cwe.mitre.org/data/definitions/693.html">693</a></td>
+							</tr>
+							<tr>
+								<th scope="row">WASC ID</th>
+								<td>15</td>
+							</tr>
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)">https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</a></li>
+										<li><a
+											href="https://owasp.org/www-community/Security_Headers">https://owasp.org/www-community/Security_Headers</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-6">
+						<h4>Authentication Request Identified</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10111/">Authentication Request Identified</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+					<li
+						id="alert-type-7">
+						<h4>Session Management Response Identified</h4>
+						<table class="alert-types-table">
+							<tr>
+								<th scope="row">Source</th>
+								<td>
+									
+									   <span>raised by a passive scanner</span> <span>(<a
+										href="https://www.zaproxy.org/docs/alerts/10112/">Session Management Response Identified</a>)
+									</span>   
+								</td>
+							</tr>
+							
+							
+							<tr>
+								<th scope="row">Reference</th>
+								<td>
+									<ol>
+										<li><a
+											href="https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/">https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</a></li>
+									</ol>
+								</td>
+							</tr>
+						</table>
+					</li>
+				</ol>
+			</section>
+		</section>
+		 
+	</main>
+</body>
+</html>
+
+
+

